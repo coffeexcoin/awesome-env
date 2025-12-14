@@ -6,3 +6,6 @@
 
 ### vscode/cursor
 - [Better App Router paths in editor tabs](vscode/nextjs-paths.md)
+
+### Solidity
+- [Generate ABIs for all contracts automatically](solidity/genabi.md)
